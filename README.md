@@ -7,9 +7,9 @@ I'm a passionate Full Stack Developer specializing in the MERN stack (MongoDB, E
 
 ## 🔧 Tech Stack
 
-- Frontend: HTML, CSS, JavaScript, React.js, Redux
-- Backend: Node.js, Express.js
-- Database: MongoDB, SQL
+- Frontend: HTML, CSS, JavaScript, React.js, Redux, Next.js
+- Backend: Node.js, Express.js, Nest.js
+- Database: MongoDB, SQL, PostgreSQL
 - DevOps: Docker, CI/CD
 - Tools: Git, Webpack, Babel, VS Code
 - Extras: Passport.js for authentication, Mapbox for interactive maps
