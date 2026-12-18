@@ -126,7 +126,7 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=arjunji123&theme=tokyonight&hide_border=true&background=0f0c29" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunji123&theme=tokyo-night&hide_border=true&area=true&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff" width="100%" alt="Contribution graph"/>
+<img src="https://ghchart.rshah.org/7c3aed/arjunji123" width="95%" alt="Contribution graph"/>
 
 </div>
 
