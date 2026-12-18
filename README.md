@@ -1,118 +1,157 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arjun%20Singh%20Naruka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20AI%20Apps&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Arjun%20Singh%20Naruka&fontSize=54&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=twinkling&desc=Full%20Stack%20Engineer%20%C2%B7%20AI%20Product%20Builder&descSize=20&descAlignY=62&descColor=a5b4fc" width="100%" alt="Arjun Singh Naruka"/>
 
 <a href="https://github.com/arjunji123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Arjun+%F0%9F%91%8B;Full+Stack+Developer+(MERN+%2B+TypeScript);I+build+products%2C+not+just+projects;Currently+building+AI+%2B+RAG+apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&multiline=false&width=760&height=50&lines=Full+Stack+Engineer+%E2%80%94+MERN+%2B+TypeScript;Building+RAG+systems+and+voice+AI+agents;Shipping+web+%26+mobile+products+end+to+end;Clean+architecture.+Real+users.+Fast+delivery." alt="Typing SVG"/>
 </a>
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-singh-naruka/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhnarukaarjun@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=arjunji123&label=VIEWS&color=7C3AED&style=for-the-badge)
+
+</div>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=arjunji123&label=Profile%20Views&color=2c5364&style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-singh-naruka/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:singhnarukaarjun@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/arjunji123?style=flat-square&logo=github&color=181717)](https://github.com/arjunji123)
+## ⚡ Who I Am
 
-</div>
+I'm a **Full Stack Engineer** who designs, builds and ships complete products: database schema, REST APIs, polished web interfaces and native mobile apps. My day-to-day stack is **React, Next.js, Node.js and TypeScript**, and I'm increasingly focused on **AI-powered applications** such as retrieval-augmented generation (RAG) and real-time voice agents.
 
----
+I care about three things: **clean architecture, strong typing, and software people actually enjoy using.**
 
-## 👨‍💻 About Me
-
-```js
-const arjun = {
+```ts
+const arjun: Engineer = {
   name: "Arjun Singh Naruka",
-  role: "Full Stack Developer",
-  focus: ["MERN Stack", "TypeScript", "AI / RAG apps", "Mobile (Kotlin)"],
-  currentlyBuilding: "AI-powered document chat & smart routing apps",
-  learning: ["Cloud & Microservices", "LLM apps", "System Design"],
-  funFact: "Code ke baad kitchen mein naye recipes experiment karta hu 🍳",
+  role: "Full Stack Engineer",
+  core: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL"],
+  expanding: ["RAG pipelines", "Voice AI agents", "Cloud & microservices", "System design"],
+  shipped: ["Food delivery platform", "Wedding marketplace", "RAG document chat", "Weather-aware routing"],
+  principles: ["Type safety first", "Ship early, iterate fast", "Own the product end to end"],
+  openTo: ["Full-time roles", "Freelance projects", "Open-source collaboration"],
 };
 ```
 
-- 🔭 Shipping real products: food delivery, trading bots, travel & e-commerce apps
-- 🤖 Exploring AI: RAG, voice agents, LLM-powered workflows
-- 🤝 Open to collaborations, freelance & full-time opportunities
+<br/>
 
----
-
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+**Languages**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,html,css&perline=6" alt="languages"/>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+**Frontend**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,materialui&perline=6" alt="frontend"/>
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,prisma,graphql&perline=6" alt="backend"/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&perline=4" alt="databases"/>
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,vercel,railway,git,github,postman,vscode,figma&perline=9" alt="tools"/>
 
 </div>
 
----
+<br/>
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**docchat-rag**](https://github.com/arjunji123/docchat-rag) | Chat with your documents: grounded, cited, private RAG | TypeScript |
-| [**truck-weather-routing**](https://github.com/arjunji123/truck-weather-routing) | Weather-aware truck routing with a map UI | Django · React |
-| [**luca-voice-agent**](https://github.com/arjunji123/luca-voice-agent) | Voice-based AI agent | JavaScript |
-| [**FreshBhoj**](https://github.com/arjunji123/Freshbhoj-website) | Food delivery: [website](https://github.com/arjunji123/Freshbhoj-website) · [backend](https://github.com/arjunji123/Freshbhoj---Backend) · [Android app](https://github.com/arjunji123/FreshBhoj---App) | TS · Kotlin |
-| [**Unitrade Hub**](https://github.com/arjunji123/Unitradehub) | Trading platform with bot & backend services | Node.js |
-| [**Meet-Bhoju**](https://github.com/arjunji123/Meet-Bhoju) | Bhoju: your food buddy | JavaScript |
-| [**Wanderlust**](https://github.com/arjunji123/Wanderlust) | Travel listing & booking app | Node · MongoDB |
-| [**Portfolio**](https://github.com/arjunji123/Portfolio) | My personal portfolio website | TypeScript |
+### 🧠 [DocChat: Grounded RAG for Your Documents](https://github.com/arjunji123/docchat-rag)
+Upload documents and ask questions in plain language. Every answer is **cited** with the exact passage, page and document version it came from, and when the documents don't contain the answer, the app says so instead of guessing. Retrieval-augmented generation is **built from scratch**: no RAG framework, no hosted vector database, no template.
+`Next.js` `Express` `TypeScript` `Tailwind CSS` `RAG`
 
----
+### 🚚 [Weather-Aware Truck Routing](https://github.com/arjunji123/truck-weather-routing)
+Helps a truck driver pick the safest route. It generates three route options, checks the forecast at every checkpoint **for the time the truck will actually be there**, scores the risk against load rules, and recommends the best route with a plain-English reason. Includes a risk-coloured map and a 0–48 hour weather heatmap with a time slider.
+`React` `Vite` `Leaflet` `Django` `OSRM`
 
-## 📊 GitHub Stats
+### 🎙️ [Luca: Real-Time Voice Agent](https://github.com/arjunji123/luca-voice-agent) · [Live Demo](https://luca-voice-agent.vercel.app)
+A voice agent that joins browser or Google Meet calls and talks back in real time. Speech is transcribed, answered by an LLM, and spoken back through text-to-speech, all in one streaming pipeline.
+`Node.js` `AssemblyAI` `OpenRouter` `Murf AI`
+
+### 🍱 FreshBhoj: Food Delivery, Full Stack
+A complete food-delivery product built across three codebases: a [Next.js website](https://github.com/arjunji123/Freshbhoj-website) ([live](https://freshbhoj-website.vercel.app)), a [TypeScript backend API](https://github.com/arjunji123/Freshbhoj---Backend), and a [native Android app](https://github.com/arjunji123/FreshBhoj---App).
+`Next.js` `TypeScript` `Node.js` `Kotlin`
+
+### 💍 [ShaadiHub: Event & Wedding Marketplace](https://github.com/arjunji123/Subhdin)
+A vendor platform for weddings and events, structured as a **monorepo**: Express + Prisma API, Expo (React Native) mobile app, and shared Zod schemas for end-to-end type safety. Features OTP authentication, vendor profiles, services and offers management, an analytics dashboard (views, leads, WhatsApp clicks), and signed Cloudinary uploads.
+`React Native` `Expo` `Express` `Prisma` `PostgreSQL` `Zod` `Docker`
+
+### 🎓 [JobReadyU: Career Roadmaps & Tech Notes](https://github.com/arjunji123/JobReadyU) · [Live Demo](https://jobreadyu.vercel.app)
+Interactive, lecture-wise tech notes with career roadmaps for Full Stack, AI Full Stack, Software Developer and Software Engineer paths, with email OTP login.
+`React` `Vite` `Express` `PostgreSQL (Neon)` `Resend`
+
+### 📈 [Unitrade Hub](https://github.com/arjunji123/Unitradehub) · [Live Demo](https://unitradehub-navy.vercel.app)
+A trading-focused platform with a Telegram bot integration, split into separate frontend, backend and bot services and deployed on Railway and AWS.
+`Node.js` `Telegram Bot API` `Railway` `AWS`
+
+<br/>
+
+## 🏗️ How I Build
+
+```mermaid
+flowchart LR
+    A[Idea] --> B[Schema & API Contracts]
+    B --> C[Typed Backend]
+    C --> D[Polished UI]
+    D --> E[CI/CD & Deploy]
+    E --> F[Feedback & Iterate]
+    F --> B
+    style A fill:#7C3AED,color:#fff,stroke:none
+    style E fill:#0A66C2,color:#fff,stroke:none
+    style F fill:#059669,color:#fff,stroke:none
+```
+
+- **Contract-first:** shared schemas (Zod, TypeScript) keep frontend and backend in sync.
+- **Production-minded:** auth, validation, error handling, Docker and deployment from day one.
+- **Product-minded:** I think about the user flow and the business goal, not only the code.
+
+<br/>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=arjunji123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjunji123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=arjunji123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0f0c29" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjunji123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0f0c29" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=arjunji123&theme=tokyonight&hide_border=true" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=arjunji123&theme=tokyonight&hide_border=true&background=0f0c29" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunji123&theme=react-dark&hide_border=true&area=true" alt="activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arjunji123&theme=tokyo-night&hide_border=true&area=true&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff" width="100%" alt="Contribution graph"/>
 
 </div>
 
----
+<br/>
 
-## 🌱 Currently Exploring
+## 🌱 Currently Leveling Up
 
-- ☁️ Cloud computing & microservices architecture
-- 🧠 LLM apps: RAG pipelines, voice agents, tool use
-- 🌐 Open source contributions
+| Focus | Goal |
+|---|---|
+| 🧠 **LLM Applications** | Production-grade RAG, tool use, and voice agents |
+| ☁️ **Cloud & Microservices** | Scalable, observable, containerised services |
+| 🏛️ **System Design** | Designing for scale, reliability and clean boundaries |
+| 🌐 **Open Source** | Contributing to the tools I use every day |
 
----
+<br/>
 
-## 📫 Let's Connect
+## 🤝 Let's Build Something
+
+I'm open to **full-time roles, freelance projects and collaborations**, especially around AI products, SaaS platforms and mobile apps. If you have an idea worth building, I'd love to hear about it.
 
 <div align="center">
-
-Koi idea hai, collaboration chahiye, ya bas tech pe baat karni hai? Message karo, reply pakka milega. 🙌
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arjun--singh--naruka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-singh-naruka/)
 [![Gmail](https://img.shields.io/badge/Gmail-singhnarukaarjun%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhnarukaarjun@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=a5b4fc&fontAlignY=70" width="100%" alt="footer"/>
 
 </div>
